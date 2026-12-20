@@ -35,6 +35,28 @@
             "command": "${command:eide.project.clean}",
             "group": "build",
             "problemMatcher": []
+        },
+        {
+            "label": "Run Zazu",
+            "type": "process",
+            "command": "${command:zazu.debugZazuCommand}",
+            "args": [
+                "${workspaceRoot}"
+            ],
+            "problemMatcher": [],
+            "dependsOn": [
+                "build"
+            ],
+            "options": {
+                "localHostPort": "3344",
+                "internalPort": "3355",
+                "boardName": "STM32F4_Discovery",
+                "boardVisuPath": "${config:ac6-zazu.installDir}\\templates",
+                "renodePath": "${config:ac6-zazu.installDir}\\renode\\bin\\Renode.exe"
+            },
+            "group": {
+                "isDefault": true
+            }
         }
     ]
 }

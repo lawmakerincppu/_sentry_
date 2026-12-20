@@ -1,0 +1,46 @@
+>>> info
+
+Compiler Full Name: Component: ARM Compiler 5.06 update 6 (build 750)
+Compiler Version: 5.06
+Builder Mode: Incremental
+The amount of C files: 46
+The amount of C++ files: 0
+The amount of Asm files: 1
+
+>>> prebuild
+
+
+
+>>> cc
+
+".\..\Application\gimbal\gimbal_app.c", line 12: Error:  #5: cannot open source input file "data_send_task.h": No such file or directory
+  #include "data_send_task.h"
+                             ^
+.\..\Application\gimbal\gimbal_app.c: 0 warnings, 1 error
+".\..\Application\chassis\chassis_app.c", line 12: Error:  #5: cannot open source input file "data_send_task.h": No such file or directory
+  #include "data_send_task.h"
+                             ^
+.\..\Application\chassis\chassis_app.c: 0 warnings, 1 error
+".\..\Application\gimbal\gimbal_task.c", line 7: Error:  #5: cannot open source input file "RV_protocol.h": No such file or directory
+  #include "RV_protocol.h"
+                          ^
+.\..\Application\gimbal\gimbal_task.c: 0 warnings, 1 error
+".\..\Application\app_init.c", line 14: Error:  #5: cannot open source input file "RV_task.h": No such file or directory
+  #include "RV_task.h"
+                      ^
+.\..\Application\app_init.c: 0 warnings, 1 error
+".\..\BSP\Src\bsp_init.c", line 15: Error:  #5: cannot open source input file "gimbal_app.h": No such file or directory
+  #include "gimbal_app.h"
+                         ^
+.\..\BSP\Src\bsp_init.c: 0 warnings, 1 error
+".\..\Core\Src\main.c", line 29: Error:  #5: cannot open source input file "usb_device.h": No such file or directory
+  #include "usb_device.h"
+                         ^
+.\..\Core\Src\main.c: 0 warnings, 1 error
+
+>>> ld
+
+
+
+>>> postbuild
+

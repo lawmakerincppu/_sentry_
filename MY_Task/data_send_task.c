@@ -134,13 +134,13 @@ void PC_ReceiveCallback(uint8_t* data, uint16_t len)
         else if (PACK_ANALYSIS_T_1.state == 0)
         {
             Comm_GimbalInfo_t* gimbal_info =  GimbalInfo_Pointer();
-            gimbal_info->vx_pc = PACK_ANALYSIS_T_1.f1 * 1000;
-            gimbal_info->vy_pc = -PACK_ANALYSIS_T_1.f2 * 1000;
-            gimbal_info->vw_pc = PACK_ANALYSIS_T_1.f3;
+            // gimbal_info->vx_pc = PACK_ANALYSIS_T_1.f1 * 1000;
+            // gimbal_info->vy_pc = -PACK_ANALYSIS_T_1.f2 * 1000;
+            // gimbal_info->vw_pc = PACK_ANALYSIS_T_1.f3;
 				
-			// gimbal_info->vx_pc = 0;
-            // gimbal_info->vy_pc = 0;
-            // gimbal_info->vw_pc = 0;
+			gimbal_info->vx_pc = 0; //步哨模式
+            gimbal_info->vy_pc = 0; //步哨模式
+            gimbal_info->vw_pc = 0; //步兵模式才用，如果是哨兵就把这三条注释掉，把上面三条取消注释
         }
         
 

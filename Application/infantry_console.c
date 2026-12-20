@@ -75,8 +75,8 @@ void ConsoleTask(void *argument)
                 }
                 else if(console.rc->sw1 == REMOTE_SWITCH_VALUE_UP)
                 {
-                    // Keyboard_Operation();
-                    Auto_sentry_Mode2();
+                    Keyboard_Operation();
+                    // Auto_sentry_Mode2();
                 }
                 else if(console.rc->sw1 == REMOTE_SWITCH_VALUE_DOWN)
                 {

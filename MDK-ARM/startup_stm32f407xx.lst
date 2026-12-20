@@ -832,14 +832,13 @@ ARM Macro Assembler    Page 13
   423 0000001C                 END
               00000000 
               00000000 
-Command Line: --debug --xref --diag_suppress=9931 --cpu=Cortex-M4.fp.sp --apcs=
-interwork --depend=.\startup_stm32f407xx.d -o.\startup_stm32f407xx.o -I..\Core\
-Inc -I../Core/Inc -I.\RTE\_Infantry -IC:\Users\29237\AppData\Local\Arm\Packs\AR
-M\CMSIS\5.9.0\CMSIS\Core\Include -IC:\Users\29237\AppData\Local\Arm\Packs\Keil\
-STM32F4xx_DFP\2.12.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include --predefine="__M
-ICROLIB SETA 1" --predefine="__UVISION_VERSION SETA 539" --predefine="_RTE_ SET
-A 1" --predefine="STM32F407xx SETA 1" --predefine="_RTE_ SETA 1" --list=startup
-_stm32f407xx.lst startup_stm32f407xx.s
+Command Line: --debug --xref --diag_suppress=9931 --cpu=Cortex-M4.fp --apcs=int
+erwork --depend=.\startup_stm32f407xx.d -o.\startup_stm32f407xx.o -I..\Core\Inc
+ -I../Core/Inc -I.\RTE\_Infantry -IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Co
+re\Include -IC:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.8.0\Drivers\CMSIS\Device\
+ST\STM32F4xx\Include --predefine="__MICROLIB SETA 1" --predefine="__UVISION_VER
+SION SETA 526" --predefine="_RTE_ SETA 1" --predefine="STM32F407xx SETA 1" --li
+st=startup_stm32f407xx.lst startup_stm32f407xx.s
 
 
 

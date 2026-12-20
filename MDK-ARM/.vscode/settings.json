@@ -32,5 +32,6 @@
         "rv_task.h": "c",
         "comm_protocol.h": "c",
         "app_init.h": "c"
-    }
+    },
+    "ac6-zazu.projectPath": "d:\\RM\\Odw_sentry\\Odw_sentry-USB\\MDK-ARM"
 }
