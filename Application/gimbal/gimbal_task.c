@@ -331,7 +331,7 @@ static void GimbalInitMode(void)
     
 
     // gimbal_handle.yaw_motor.mode = ENCONDE_MODE;
-    gimbal_handle.pitch_motor.mode = ENCONDE_MODE;
+    gimbal_handle.pitch_motor.mode = PITCH_INIT_MODE;
     gimbal_handle.yaw_motor.mode = J4310_MIT_ANGLE_MODE;
     dm_motor_enable(gimbal_handle.gimbal_can,&motor[Motor1]);
     

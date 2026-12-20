@@ -54,6 +54,19 @@ void GimbalMotorChangeProtect(GimbalMotor_t* motor)
 {
     if (motor->last_mode != motor->mode)
     {
+        if (motor->mode == PITCH_INIT_MODE)
+        {
+            Gimbal_PID_Clear(&motor->pid);
+            motor->pid.inter_pid.i = 0.5f;
+            motor->pid.inter_pid.integral_limit = 5000.0f;
+        }
+        else if (motor->last_mode == PITCH_INIT_MODE)
+        {
+            motor->pid.inter_pid.i = 0.0f;
+            motor->pid.inter_pid.integral_limit = 8000.0f;
+            Gimbal_PID_Clear(&motor->pid);
+        }
+
         if(motor->mode == RAW_VALUE_MODE)
         {
             motor->given_value = motor->current_set;
@@ -62,7 +75,9 @@ void GimbalMotorChangeProtect(GimbalMotor_t* motor)
         {
             motor->given_value = motor->sensor.gyro_angle;
         }
-        else if (motor->mode == ENCONDE_MODE || motor->mode == J4310_MIT_ANGLE_MODE)
+        else if (motor->mode == ENCONDE_MODE ||
+                 motor->mode == J4310_MIT_ANGLE_MODE ||
+                 motor->mode == PITCH_INIT_MODE)
         {
             motor->given_value = motor->sensor.relative_angle;
         }
@@ -119,6 +134,17 @@ void GimbalMotorControl(GimbalMotor_t* motor)
         //                                      motor->sensor.gyro_angle,
         //                                      motor->sensor.palstance,
         //                                      motor->vision_speed) ;                                   
+    }
+    else if (motor->mode == PITCH_INIT_MODE)
+    {
+        float current = Gimbal_PID_Calc(&motor->pid,
+                                       motor->given_value,
+                                       motor->sensor.relative_angle,
+                                       motor->sensor.palstance);
+
+        current += cosf(motor->sensor.gyro_angle / 57.3f) * 4200.0f;
+        VAL_LIMIT(current, -GM6020_MOTOR_MAX_CURRENT, GM6020_MOTOR_MAX_CURRENT);
+        motor->current_set = (int16_t)current;
     }
     else if(motor->mode == ENCONDE_MODE)
     {

@@ -1844,7 +1844,7 @@ I (../Components/utils/fifo.h)(0x64018DE0)
 I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x599EDB3C)
 I (../BSP/Inc/bsp_uart.h)(0x64018DE2)
 I (../Core/Inc/usart.h)(0x69E58DDE)
-I (../Application/gimbal/gimbal_app.h)(0x6A2C1D52)
+I (../Application/gimbal/gimbal_app.h)(0x6B27ECD0)
 I (../Components/drvices/RemoteControl/remote_control.h)(0x64018DE0)
 I (../Components/utils/struct_typedef.h)(0x64018DE0)
 I (../Components/drvices/IMU/imu_driver.h)(0x679849EE)
@@ -2079,7 +2079,7 @@ I (../BSP/Inc/bsp_def.h)(0x64018DE2)
 I (../Core/Inc/can.h)(0x69E58DDC)
 I (../Components/algorithms/pid.h)(0x6A2C1D52)
 I (../Application/infantry_console.h)(0x69C0BCFA)
-I (../Application/gimbal/gimbal_app.h)(0x6A2C1D52)
+I (../Application/gimbal/gimbal_app.h)(0x6B27ECD0)
 I (../Application/detect_task.h)(0x69B3D58A)
 I (../BSP/Inc/bsp_init.h)(0x64018DE2)
 I (../BSP/Inc/bsp_delay.h)(0x64018DE2)
@@ -2962,7 +2962,7 @@ I (../Components/drvices/IMU/ist8310driver.h)(0x64018DE0)
 I (../Components/algorithms/AHRS.h)(0x64018DE0)
 I (../Components/algorithms/AHRS_MiddleWare.h)(0x64018DE0)
 I (../Components/algorithms/pid.h)(0x6A2C1D52)
-I (../Application/gimbal/gimbal_app.h)(0x6A2C1D52)
+I (../Application/gimbal/gimbal_app.h)(0x6B27ECD0)
 I (..\Application\detect_task.h)(0x69B3D58A)
 I (../BSP/Inc/bsp_init.h)(0x64018DE2)
 I (../BSP/Inc/bsp_delay.h)(0x64018DE2)
@@ -3258,7 +3258,7 @@ I (../Components/drvices/Motor/motor.h)(0x69F15B54)
 I (../Components/algorithms/pid.h)(0x6A2C1D52)
 I (../Application/infantry_console.h)(0x69C0BCFA)
 I (..\Application\chassis/chassis_task.h)(0x64018DE2)
-I (..\Application\gimbal/gimbal_app.h)(0x6A2C1D52)
+I (..\Application\gimbal/gimbal_app.h)(0x6B27ECD0)
 I (..\Application\gimbal/gimbal_task.h)(0x69527D7A)
 I (..\Application\gimbal/shoot_task.h)(0x69DB1BEA)
 I (../Components/drvices/Motor/blocked.h)(0x64018DE0)
@@ -3402,10 +3402,10 @@ I (../BSP/Inc/bsp_def.h)(0x64018DE2)
 I (../Core/Inc/can.h)(0x69E58DDC)
 I (../Components/algorithms/pid.h)(0x6A2C1D52)
 I (../Application/infantry_console.h)(0x69C0BCFA)
-I (..\Application\gimbal/gimbal_app.h)(0x6A2C1D52)
+I (..\Application\gimbal/gimbal_app.h)(0x6B27ECD0)
 I (../Components/Comm/user_protocol.h)(0x6A30B170)
-F (..\Application\gimbal\gimbal_app.c)(0x6B0A5386)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../BSP/Inc -I ../Components/utils -I ../Components/drvices -I ../Components/algorithms -I ../Components/Comm -I ../Components/SoftwareTimer -I ../Application -I ../MY_Task -I ../Application/chassis -I ../Components/drvices/Buzzer -I ../Components/drvices/RGB_Led -I ../Components/drvices/IMU -I ../Components/drvices/Motor -I ../Components/drvices/RemoteControl -I ../Application/gimbal -I ../USB_DEVICE/App -I ../USB_DEVICE/Target -I ../Middlewares/ST/STM32_USB_Device_Library/Core/Inc -I ../Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Inc-I.\RTE\_Infantry-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.8.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32F407xx -DUSE_HAL_DRIVER -DSTM32F407xx -DUSE_HAL_DRIVER -DSTM32F407xx -DARM_MATH_CM4 -D__FPU_USED="1U" -D__FPU_PRESENT="1U" -D__CC_ARM -DARM_MATH_MATRIX_CHECK -DARM_MATH_ROUNDING-o .\gimbal_app.o --omf_browse .\gimbal_app.crf --depend .\gimbal_app.d)
-I (..\Application\gimbal\gimbal_app.h)(0x6A2C1D52)
+F (..\Application\gimbal\gimbal_app.c)(0x6B27E0D7)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../BSP/Inc -I ../Components/utils -I ../Components/drvices -I ../Components/algorithms -I ../Components/Comm -I ../Components/SoftwareTimer -I ../Application -I ../MY_Task -I ../Application/chassis -I ../Components/drvices/Buzzer -I ../Components/drvices/RGB_Led -I ../Components/drvices/IMU -I ../Components/drvices/Motor -I ../Components/drvices/RemoteControl -I ../Application/gimbal -I ../USB_DEVICE/App -I ../USB_DEVICE/Target -I ../Middlewares/ST/STM32_USB_Device_Library/Core/Inc -I ../Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Inc-I.\RTE\_Infantry-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.8.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32F407xx -DUSE_HAL_DRIVER -DSTM32F407xx -DUSE_HAL_DRIVER -DSTM32F407xx -DARM_MATH_CM4 -D__FPU_USED="1U" -D__FPU_PRESENT="1U" -D__CC_ARM -DARM_MATH_MATRIX_CHECK -DARM_MATH_ROUNDING-o .\gimbal_app.o --omf_browse .\gimbal_app.crf --depend .\gimbal_app.d)
+I (..\Application\gimbal\gimbal_app.h)(0x6B27ECD0)
 I (../Components/drvices/RemoteControl/remote_control.h)(0x64018DE0)
 I (../Components/utils/struct_typedef.h)(0x64018DE0)
 I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
@@ -3483,9 +3483,9 @@ I (../Components/drvices/Motor/dm_motor_ctrl.h)(0x694A89A6)
 I (../Components/drvices/Motor/dm_motor_drv.h)(0x69648B4E)
 I (../MY_Task/MY_protocol.h)(0x6A291F84)
 I (../MY_Task/MY_protocol_configuration.h)(0x6904C120)
-F (..\Application\gimbal\gimbal_function.c)(0x6A3A8910)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../BSP/Inc -I ../Components/utils -I ../Components/drvices -I ../Components/algorithms -I ../Components/Comm -I ../Components/SoftwareTimer -I ../Application -I ../MY_Task -I ../Application/chassis -I ../Components/drvices/Buzzer -I ../Components/drvices/RGB_Led -I ../Components/drvices/IMU -I ../Components/drvices/Motor -I ../Components/drvices/RemoteControl -I ../Application/gimbal -I ../USB_DEVICE/App -I ../USB_DEVICE/Target -I ../Middlewares/ST/STM32_USB_Device_Library/Core/Inc -I ../Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Inc-I.\RTE\_Infantry-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.8.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32F407xx -DUSE_HAL_DRIVER -DSTM32F407xx -DUSE_HAL_DRIVER -DSTM32F407xx -DARM_MATH_CM4 -D__FPU_USED="1U" -D__FPU_PRESENT="1U" -D__CC_ARM -DARM_MATH_MATRIX_CHECK -DARM_MATH_ROUNDING-o .\gimbal_function.o --omf_browse .\gimbal_function.crf --depend .\gimbal_function.d)
+F (..\Application\gimbal\gimbal_function.c)(0x6B27ECD0)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../BSP/Inc -I ../Components/utils -I ../Components/drvices -I ../Components/algorithms -I ../Components/Comm -I ../Components/SoftwareTimer -I ../Application -I ../MY_Task -I ../Application/chassis -I ../Components/drvices/Buzzer -I ../Components/drvices/RGB_Led -I ../Components/drvices/IMU -I ../Components/drvices/Motor -I ../Components/drvices/RemoteControl -I ../Application/gimbal -I ../USB_DEVICE/App -I ../USB_DEVICE/Target -I ../Middlewares/ST/STM32_USB_Device_Library/Core/Inc -I ../Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Inc-I.\RTE\_Infantry-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.8.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32F407xx -DUSE_HAL_DRIVER -DSTM32F407xx -DUSE_HAL_DRIVER -DSTM32F407xx -DARM_MATH_CM4 -D__FPU_USED="1U" -D__FPU_PRESENT="1U" -D__CC_ARM -DARM_MATH_MATRIX_CHECK -DARM_MATH_ROUNDING-o .\gimbal_function.o --omf_browse .\gimbal_function.crf --depend .\gimbal_function.d)
 I (..\Application\gimbal\gimbal_function.h)(0x6A37E490)
-I (..\Application\gimbal\gimbal_app.h)(0x6A2C1D52)
+I (..\Application\gimbal\gimbal_app.h)(0x6B27ECD0)
 I (../Components/drvices/RemoteControl/remote_control.h)(0x64018DE0)
 I (../Components/utils/struct_typedef.h)(0x64018DE0)
 I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
@@ -3543,7 +3543,7 @@ I (../Components/algorithms/ramp.h)(0x64018DE2)
 I (../Components/algorithms/arm_math.h)(0x64018DE2)
 I (C:\Keil_v5\ARM\ARMCC\include\math.h)(0x599EDB3E)
 I (../Components/algorithms/user_lib.h)(0x694D1E7A)
-F (..\Application\gimbal\gimbal_task.c)(0x6A3B429A)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../BSP/Inc -I ../Components/utils -I ../Components/drvices -I ../Components/algorithms -I ../Components/Comm -I ../Components/SoftwareTimer -I ../Application -I ../MY_Task -I ../Application/chassis -I ../Components/drvices/Buzzer -I ../Components/drvices/RGB_Led -I ../Components/drvices/IMU -I ../Components/drvices/Motor -I ../Components/drvices/RemoteControl -I ../Application/gimbal -I ../USB_DEVICE/App -I ../USB_DEVICE/Target -I ../Middlewares/ST/STM32_USB_Device_Library/Core/Inc -I ../Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Inc-I.\RTE\_Infantry-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.8.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32F407xx -DUSE_HAL_DRIVER -DSTM32F407xx -DUSE_HAL_DRIVER -DSTM32F407xx -DARM_MATH_CM4 -D__FPU_USED="1U" -D__FPU_PRESENT="1U" -D__CC_ARM -DARM_MATH_MATRIX_CHECK -DARM_MATH_ROUNDING-o .\gimbal_task.o --omf_browse .\gimbal_task.crf --depend .\gimbal_task.d)
+F (..\Application\gimbal\gimbal_task.c)(0x6B27ECD0)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../BSP/Inc -I ../Components/utils -I ../Components/drvices -I ../Components/algorithms -I ../Components/Comm -I ../Components/SoftwareTimer -I ../Application -I ../MY_Task -I ../Application/chassis -I ../Components/drvices/Buzzer -I ../Components/drvices/RGB_Led -I ../Components/drvices/IMU -I ../Components/drvices/Motor -I ../Components/drvices/RemoteControl -I ../Application/gimbal -I ../USB_DEVICE/App -I ../USB_DEVICE/Target -I ../Middlewares/ST/STM32_USB_Device_Library/Core/Inc -I ../Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Inc-I.\RTE\_Infantry-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.8.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32F407xx -DUSE_HAL_DRIVER -DSTM32F407xx -DUSE_HAL_DRIVER -DSTM32F407xx -DARM_MATH_CM4 -D__FPU_USED="1U" -D__FPU_PRESENT="1U" -D__CC_ARM -DARM_MATH_MATRIX_CHECK -DARM_MATH_ROUNDING-o .\gimbal_task.o --omf_browse .\gimbal_task.crf --depend .\gimbal_task.d)
 I (..\Application\gimbal\gimbal_task.h)(0x69527D7A)
 I (../Application/infantry_def.h)(0x69E9865A)
 I (../Components/drvices/Motor/motor.h)(0x69F15B54)
@@ -3606,7 +3606,7 @@ I (../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h)(0x69E58DA0)
 I (../Middlewares/Third_Party/FreeRTOS/Source/include/semphr.h)(0x69E58DA0)
 I (../Middlewares/Third_Party/FreeRTOS/Source/include/event_groups.h)(0x69E58DA0)
 I (..\Application\gimbal\gimbal_function.h)(0x6A37E490)
-I (..\Application\gimbal\gimbal_app.h)(0x6A2C1D52)
+I (..\Application\gimbal\gimbal_app.h)(0x6B27ECD0)
 I (../Components/drvices/RemoteControl/remote_control.h)(0x64018DE0)
 I (../Components/drvices/IMU/imu_driver.h)(0x679849EE)
 I (../Components/drvices/IMU/BMI088driver.h)(0x64018DE0)
@@ -3714,14 +3714,14 @@ I (../Core/Inc/usart.h)(0x69E58DDE)
 I (../Application/detect_task.h)(0x69B3D58A)
 I (../Components/Comm/referee_system.h)(0x69513ED6)
 I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x599EDB3C)
-I (..\Application\gimbal\gimbal_app.h)(0x6A2C1D52)
+I (..\Application\gimbal\gimbal_app.h)(0x6B27ECD0)
 I (../Components/drvices/IMU/imu_driver.h)(0x679849EE)
 I (../Components/drvices/IMU/BMI088driver.h)(0x64018DE0)
 I (../Components/drvices/IMU/ist8310driver.h)(0x64018DE0)
 I (../Components/algorithms/AHRS.h)(0x64018DE0)
 I (../Components/algorithms/AHRS_MiddleWare.h)(0x64018DE0)
 F (..\Application\gimbal\dm_motor.c)(0x693BCAD0)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../BSP/Inc -I ../Components/utils -I ../Components/drvices -I ../Components/algorithms -I ../Components/Comm -I ../Components/SoftwareTimer -I ../Application -I ../MY_Task -I ../Application/chassis -I ../Components/drvices/Buzzer -I ../Components/drvices/RGB_Led -I ../Components/drvices/IMU -I ../Components/drvices/Motor -I ../Components/drvices/RemoteControl -I ../Application/gimbal -I ../USB_DEVICE/App -I ../USB_DEVICE/Target -I ../Middlewares/ST/STM32_USB_Device_Library/Core/Inc -I ../Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Inc-I.\RTE\_Infantry-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.8.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32F407xx -DUSE_HAL_DRIVER -DSTM32F407xx -DUSE_HAL_DRIVER -DSTM32F407xx -DARM_MATH_CM4 -D__FPU_USED="1U" -D__FPU_PRESENT="1U" -D__CC_ARM -DARM_MATH_MATRIX_CHECK -DARM_MATH_ROUNDING-o .\dm_motor.o --omf_browse .\dm_motor.crf --depend .\dm_motor.d)
-F (..\Application\chassis\chassis_app.c)(0x6A2D4506)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../BSP/Inc -I ../Components/utils -I ../Components/drvices -I ../Components/algorithms -I ../Components/Comm -I ../Components/SoftwareTimer -I ../Application -I ../MY_Task -I ../Application/chassis -I ../Components/drvices/Buzzer -I ../Components/drvices/RGB_Led -I ../Components/drvices/IMU -I ../Components/drvices/Motor -I ../Components/drvices/RemoteControl -I ../Application/gimbal -I ../USB_DEVICE/App -I ../USB_DEVICE/Target -I ../Middlewares/ST/STM32_USB_Device_Library/Core/Inc -I ../Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Inc-I.\RTE\_Infantry-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.8.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32F407xx -DUSE_HAL_DRIVER -DSTM32F407xx -DUSE_HAL_DRIVER -DSTM32F407xx -DARM_MATH_CM4 -D__FPU_USED="1U" -D__FPU_PRESENT="1U" -D__CC_ARM -DARM_MATH_MATRIX_CHECK -DARM_MATH_ROUNDING-o .\chassis_app.o --omf_browse .\chassis_app.crf --depend .\chassis_app.d)
+F (..\Application\chassis\chassis_app.c)(0x6B27DDEA)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../BSP/Inc -I ../Components/utils -I ../Components/drvices -I ../Components/algorithms -I ../Components/Comm -I ../Components/SoftwareTimer -I ../Application -I ../MY_Task -I ../Application/chassis -I ../Components/drvices/Buzzer -I ../Components/drvices/RGB_Led -I ../Components/drvices/IMU -I ../Components/drvices/Motor -I ../Components/drvices/RemoteControl -I ../Application/gimbal -I ../USB_DEVICE/App -I ../USB_DEVICE/Target -I ../Middlewares/ST/STM32_USB_Device_Library/Core/Inc -I ../Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Inc-I.\RTE\_Infantry-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.8.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32F407xx -DUSE_HAL_DRIVER -DSTM32F407xx -DUSE_HAL_DRIVER -DSTM32F407xx -DARM_MATH_CM4 -D__FPU_USED="1U" -D__FPU_PRESENT="1U" -D__CC_ARM -DARM_MATH_MATRIX_CHECK -DARM_MATH_ROUNDING-o .\chassis_app.o --omf_browse .\chassis_app.crf --depend .\chassis_app.d)
 I (..\Application\chassis\chassis_app.h)(0x69513E72)
 I (../Components/drvices/RemoteControl/remote_control.h)(0x64018DE0)
 I (../Components/utils/struct_typedef.h)(0x64018DE0)
@@ -3789,7 +3789,7 @@ I (../Core/Inc/usart.h)(0x69E58DDE)
 I (../Components/Comm/comm_protocol.h)(0x64018DE0)
 I (../Components/utils/linux_list.h)(0x64018DE0)
 I (../Components/Comm/user_protocol.h)(0x6A30B170)
-I (../Application/gimbal/gimbal_app.h)(0x6A2C1D52)
+I (../Application/gimbal/gimbal_app.h)(0x6B27ECD0)
 I (../Components/Comm/referee_system.h)(0x69513ED6)
 I (../Application/timer_task.h)(0x64018DE2)
 I (../Components/SoftwareTimer/soft_timer.h)(0x64018DE0)
@@ -3868,7 +3868,7 @@ I (../Core/Inc/tim.h)(0x69E58DDE)
 I (../BSP/Inc/bsp_i2c.h)(0x64018DE2)
 I (../BSP/Inc/bsp_uart.h)(0x64018DE2)
 I (../Core/Inc/usart.h)(0x69E58DDE)
-F (..\Application\chassis\chassis_task.c)(0x6964A684)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../BSP/Inc -I ../Components/utils -I ../Components/drvices -I ../Components/algorithms -I ../Components/Comm -I ../Components/SoftwareTimer -I ../Application -I ../MY_Task -I ../Application/chassis -I ../Components/drvices/Buzzer -I ../Components/drvices/RGB_Led -I ../Components/drvices/IMU -I ../Components/drvices/Motor -I ../Components/drvices/RemoteControl -I ../Application/gimbal -I ../USB_DEVICE/App -I ../USB_DEVICE/Target -I ../Middlewares/ST/STM32_USB_Device_Library/Core/Inc -I ../Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Inc-I.\RTE\_Infantry-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.8.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32F407xx -DUSE_HAL_DRIVER -DSTM32F407xx -DUSE_HAL_DRIVER -DSTM32F407xx -DARM_MATH_CM4 -D__FPU_USED="1U" -D__FPU_PRESENT="1U" -D__CC_ARM -DARM_MATH_MATRIX_CHECK -DARM_MATH_ROUNDING-o .\chassis_task.o --omf_browse .\chassis_task.crf --depend .\chassis_task.d)
+F (..\Application\chassis\chassis_task.c)(0x6B27CD9C)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../BSP/Inc -I ../Components/utils -I ../Components/drvices -I ../Components/algorithms -I ../Components/Comm -I ../Components/SoftwareTimer -I ../Application -I ../MY_Task -I ../Application/chassis -I ../Components/drvices/Buzzer -I ../Components/drvices/RGB_Led -I ../Components/drvices/IMU -I ../Components/drvices/Motor -I ../Components/drvices/RemoteControl -I ../Application/gimbal -I ../USB_DEVICE/App -I ../USB_DEVICE/Target -I ../Middlewares/ST/STM32_USB_Device_Library/Core/Inc -I ../Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Inc-I.\RTE\_Infantry-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.8.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32F407xx -DUSE_HAL_DRIVER -DSTM32F407xx -DUSE_HAL_DRIVER -DSTM32F407xx -DARM_MATH_CM4 -D__FPU_USED="1U" -D__FPU_PRESENT="1U" -D__CC_ARM -DARM_MATH_MATRIX_CHECK -DARM_MATH_ROUNDING-o .\chassis_task.o --omf_browse .\chassis_task.crf --depend .\chassis_task.d)
 I (..\Application\chassis\chassis_task.h)(0x64018DE2)
 I (../Application/infantry_def.h)(0x69E9865A)
 I (../Components/drvices/Motor/motor.h)(0x69F15B54)
@@ -3946,7 +3946,7 @@ I (../Components/algorithms/user_lib.h)(0x694D1E7A)
 I (../Components/Comm/user_protocol.h)(0x6A30B170)
 I (../Components/Comm/comm_protocol.h)(0x64018DE0)
 I (../Components/utils/linux_list.h)(0x64018DE0)
-I (../Application/gimbal/gimbal_app.h)(0x6A2C1D52)
+I (../Application/gimbal/gimbal_app.h)(0x6B27ECD0)
 F (..\MY_Task\data_send_task.c)(0x6B0A5348)(--c99 -c --cpu Cortex-M4.fp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Middlewares/Third_Party/FreeRTOS/Source/include -I ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS -I ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../BSP/Inc -I ../Components/utils -I ../Components/drvices -I ../Components/algorithms -I ../Components/Comm -I ../Components/SoftwareTimer -I ../Application -I ../MY_Task -I ../Application/chassis -I ../Components/drvices/Buzzer -I ../Components/drvices/RGB_Led -I ../Components/drvices/IMU -I ../Components/drvices/Motor -I ../Components/drvices/RemoteControl -I ../Application/gimbal -I ../USB_DEVICE/App -I ../USB_DEVICE/Target -I ../Middlewares/ST/STM32_USB_Device_Library/Core/Inc -I ../Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Inc-I.\RTE\_Infantry-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\5.4.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\2.8.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include-D__UVISION_VERSION="526" -D_RTE_ -DSTM32F407xx -DUSE_HAL_DRIVER -DSTM32F407xx -DUSE_HAL_DRIVER -DSTM32F407xx -DARM_MATH_CM4 -D__FPU_USED="1U" -D__FPU_PRESENT="1U" -D__CC_ARM -DARM_MATH_MATRIX_CHECK -DARM_MATH_ROUNDING-o .\data_send_task.o --omf_browse .\data_send_task.crf --depend .\data_send_task.d)
 I (..\MY_Task\data_send_task.h)(0x6A2C1D52)
 I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x599EDB3E)
@@ -4032,7 +4032,7 @@ I (..\MY_Task\MY_protocol_configuration.h)(0x6904C120)
 I (../Components/Comm/user_protocol.h)(0x6A30B170)
 I (../Components/Comm/comm_protocol.h)(0x64018DE0)
 I (../Components/utils/linux_list.h)(0x64018DE0)
-I (../Application/gimbal/gimbal_app.h)(0x6A2C1D52)
+I (../Application/gimbal/gimbal_app.h)(0x6B27ECD0)
 I (../Components/Comm/referee_system.h)(0x69513ED6)
 I (..\MY_Task\RV_protocol.h)(0x691FB3EC)
 I (../Components/drvices/Motor/dm_motor_drv.h)(0x69648B4E)
@@ -4093,7 +4093,7 @@ I (../Components/Comm/crc.h)(0x64018DE0)
 I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x599EDB3C)
 I (C:\Keil_v5\ARM\ARMCC\include\string.h)(0x599EDB3C)
 I (..\MY_Task\data_send_task.h)(0x6A2C1D52)
-I (../Application/gimbal/gimbal_app.h)(0x6A2C1D52)
+I (../Application/gimbal/gimbal_app.h)(0x6B27ECD0)
 I (../Components/drvices/RemoteControl/remote_control.h)(0x64018DE0)
 I (../Components/utils/struct_typedef.h)(0x64018DE0)
 I (../Components/drvices/IMU/imu_driver.h)(0x679849EE)
@@ -4227,7 +4227,7 @@ I (../Components/drvices/Motor/motor.h)(0x69F15B54)
 I (../BSP/Inc/bsp_can.h)(0x64018DE2)
 I (../BSP/Inc/bsp_def.h)(0x64018DE2)
 I (../Core/Inc/can.h)(0x69E58DDC)
-I (../Application/gimbal/gimbal_app.h)(0x6A2C1D52)
+I (../Application/gimbal/gimbal_app.h)(0x6B27ECD0)
 I (../Components/drvices/RemoteControl/remote_control.h)(0x64018DE0)
 I (../Components/drvices/IMU/imu_driver.h)(0x679849EE)
 I (../Components/drvices/IMU/BMI088driver.h)(0x64018DE0)

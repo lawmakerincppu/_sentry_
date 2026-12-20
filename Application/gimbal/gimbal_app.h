@@ -27,6 +27,7 @@ typedef enum
     ENCONDE_MODE,
     J4310_MIT_VEL_MODE,
     J4310_MIT_ANGLE_MODE,
+    PITCH_INIT_MODE,
 } GimbalMotorMode_e;
 
 typedef struct
